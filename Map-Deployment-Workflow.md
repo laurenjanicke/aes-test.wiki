@@ -2,9 +2,9 @@ This page documents the process for how to get from a spreadsheet of companies t
 
 # Table of Contents
 
-* The spreadsheet
-* Python scripts
-* Github pages
+* [The spreadsheet](https://github.com/laurenjanicke/aes-test/wiki/Map-Deployment-Workflow#the-spreadsheet)
+* [Python scripts](https://github.com/laurenjanicke/aes-test/wiki/Map-Deployment-Workflow#python-scripts)
+* [Github pages](https://github.com/laurenjanicke/aes-test/wiki/Map-Deployment-Workflow#github-pages)
 
 # The spreadsheet
 
